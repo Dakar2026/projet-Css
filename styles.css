@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #071a3d;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+}
+
+.logo span {
+    color: #ffd000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd000;
+}
+
+/* ACCUEIL */
+header {
+    background: linear-gradient(135deg, #06245c, #0877d1);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+header h1 span {
+    color: #ffd000;
+}
+
+header p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #ffd000;
+    color: #071a3d;
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    width: 80%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #071a3d;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+section h2 span {
+    color: #0877d1;
+}
+
+/* CARTES */
+.cartes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.carte {
+    width: 250px;
+    padding: 25px;
+    background-color: #f4f6f9;
+    border-radius: 10px;
+    border-bottom: 5px solid #ffd000;
+}
+
+.carte h3 {
+    color: #0877d1;
+    margin-bottom: 10px;
+}
+
+/* PROJETS */
+.projet {
+    width: 300px;
+    padding: 25px;
+    background-color: #071a3d;
+    color: white;
+    border-radius: 10px;
+}
+
+.projet h3 {
+    color: #ffd000;
+    margin-bottom: 15px;
+}
+
+.projet a {
+    color: #ffd000;
+}
+
+/* FOOTER */
+footer {
+    background-color: #071a3d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
